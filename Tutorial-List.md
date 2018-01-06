@@ -16,7 +16,7 @@ http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html
 11. tablemodel guide:  https://www.thoughtco.com/defaulttablemodel-overview-2033890
 12. Resultset: https://stackoverflow.com/questions/867194/java-resultset-how-to-check-if-there-are-any-results
 13. Context menu: https://stackoverflow.com/questions/2793940/why-right-click-is-not-working-on-java-application
-
+14. setup offline config file: http://www.mkyong.com/java/java-properties-file-examples/
 
 **Additional:**
 
